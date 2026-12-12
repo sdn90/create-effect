@@ -1,4 +1,4 @@
-# create-effect-app
+# create-effect
 
 Keep your agents writing idiomatic Effect, without hand-configuring the Effect lint rules, tsrs patching and agent instructions.
 
