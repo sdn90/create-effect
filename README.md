@@ -37,5 +37,3 @@ vp install
 vp check
 vp test
 ```
-
-`vp create` copies only the committed contents of `template/`, so files at the repo root never reach generated projects. Upgrade `@effect/tsgo`, `tsrs` and `vite-plus` together, as described in [template/README.md](template/README.md).
