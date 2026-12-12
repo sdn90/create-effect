@@ -21,7 +21,6 @@ An Effect project template built for AI agents.
 ## What agents get
 
 - **AGENTS.md**: Effect's official instructions, which point at the guide and source shipped with the installed `effect` version, plus the Vite+ instructions, which refresh on each `vp install`.
-- **One gate**: `vp check` runs format, lint and type check together, and `denyWarnings` makes any warning fail it.
 - **The strictest lint**: every `@effect/tsgo` rule set (strict, effect-native, style, correctness and antipattern), which bans globals like `console`, `Date`, `fetch` and `process.env` in favor of Effect services.
 - **A pre-commit hook**: runs `vp check --fix` on staged files.
 - **The Effect language service** in the type checker, through a patched tsrs.
