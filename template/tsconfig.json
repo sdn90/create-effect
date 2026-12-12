@@ -2,13 +2,16 @@
   "$schema": "./node_modules/@effect/tsgo/schema.json",
   "compilerOptions": {
     "target": "esnext",
-    "lib": ["es2023"],
+    "lib": ["es2025"],
     "moduleDetection": "force",
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "resolveJsonModule": true,
-    "types": ["node"],
+    "types": [],
     "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedSideEffectImports": true,
     "noUnusedLocals": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
@@ -22,5 +25,6 @@
         "diagnostics": false
       }
     ]
-  }
+  },
+  "include": ["src"]
 }
