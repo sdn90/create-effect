@@ -29,7 +29,7 @@ Keep your agents writing idiomatic Effect, without hand-configuring the Effect l
 
 `unstable-api-usage` is off, so `http`, `sql`, `cli` and `FileSystem` are allowed.
 
-Experimental APIs still fail lint. These are mostly Effect UI, the MCP client, GraphQL, Protobuf and circuit breakers. To use them, turn off `effecttsgo/experimental-api-usage` in `vite.config.ts`.
+`experimental-api-usage` stays on. Turn it off in `vite.config.ts` to use Effect UI, the MCP client, GraphQL or Protobuf.
 
 ## Stack
 
