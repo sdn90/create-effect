@@ -1,6 +1,6 @@
 # create-effect-app
 
-An Effect project template built for AI agents.
+AI agents write Effect 3, or skip Effect's APIs for plain TypeScript. This template keeps them on idiomatic Effect 4.
 
 ## Create a project
 
