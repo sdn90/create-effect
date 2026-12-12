@@ -28,12 +28,3 @@ An Effect project template built for AI agents.
 ## Stack
 
 Effect 4, Vite+ (Oxlint, Oxfmt, Vitest, tsdown), tsrs and pnpm.
-
-## Work on the template
-
-```bash
-cd template
-vp install
-vp check
-vp test
-```
