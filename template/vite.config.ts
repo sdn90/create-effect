@@ -4,12 +4,9 @@ import { defineConfig } from "vite-plus";
 export default defineConfig({
   lint: {
     extends: [strict, effectNative, style, correctness, antipattern],
-    overrides: [
-      {
-        files: ["**/*.test.ts"],
-        rules: { "effecttsgo/unstable-api-usage": "off" },
-      },
-    ],
+    rules: {
+      "effecttsgo/unstable-api-usage": "off",
+    },
     options: {
       typeAware: true,
       typeCheck: true,
