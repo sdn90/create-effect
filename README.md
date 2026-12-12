@@ -18,7 +18,7 @@ Keep your agents writing idiomatic Effect, without hand-configuring the Effect l
    vp config
    ```
 
-## What agents get
+## What's included
 
 - **AGENTS.md**: Effect's official instructions, which point at the guide and source shipped with the installed `effect` version, plus the Vite+ instructions, which refresh on each `vp install`.
 - **The strictest lint**: every `@effect/tsgo` rule set (strict, effect-native, style, correctness and antipattern), which bans globals like `console`, `Date`, `fetch` and `process.env` in favor of Effect services.
