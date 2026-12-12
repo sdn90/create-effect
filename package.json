@@ -5,7 +5,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sdn90/create-effect-app.git"
+    "url": "git+https://github.com/sdn90/create-effect.git"
   },
   "bin": {
     "create-effect": "bin.mjs"
