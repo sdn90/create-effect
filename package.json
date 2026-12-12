@@ -1,6 +1,6 @@
 {
   "name": "@sdn90/create-effect",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Effect template for AI agents",
   "type": "module",
   "repository": {
