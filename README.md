@@ -7,7 +7,7 @@ Keep your agents writing idiomatic Effect, without hand-configuring the Effect l
 1. Create the project:
 
    ```bash
-   vp create github:sdn90/create-effect-app/template -- my-app
+   vp create @sdn90/effect -- my-app
    ```
 
 2. Turn on the pre-commit hook:
