@@ -1,13 +1,9 @@
-import { recommended } from "@effect/tsgo/oxlint-presets";
+import { antipattern, correctness, effectNative, strict, style } from "@effect/tsgo/oxlint-presets";
 import { defineConfig } from "vite-plus";
 
 export default defineConfig({
-  pack: {
-    dts: false,
-    exports: true,
-  },
   lint: {
-    extends: [recommended],
+    extends: [strict, effectNative, style, correctness, antipattern],
     overrides: [
       {
         files: ["**/*.test.ts"],
@@ -17,6 +13,7 @@ export default defineConfig({
     options: {
       typeAware: true,
       typeCheck: true,
+      denyWarnings: true,
     },
   },
   fmt: {},

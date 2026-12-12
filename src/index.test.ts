@@ -5,7 +5,8 @@ import { EmptyName, greet } from "./index.ts";
 describe("greet", () => {
   it.effect("greets a trimmed name", () =>
     Effect.gen(function* () {
-      assert.strictEqual(yield* greet("  Ada "), "Hello, Ada!");
+      const greeting = yield* greet("  Ada ");
+      assert.strictEqual(greeting, "Hello, Ada!");
     }),
   );
 
