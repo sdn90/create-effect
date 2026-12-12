@@ -1,0 +1,23 @@
+{
+  "name": "@sdn90/create-effect",
+  "version": "0.1.0",
+  "description": "Effect template for AI agents",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sdn90/create-effect-app.git"
+  },
+  "bin": {
+    "create-effect": "bin.mjs"
+  },
+  "files": [
+    "bin.mjs",
+    "template",
+    "!template/node_modules",
+    "!template/dist",
+    "!template/pnpm-lock.yaml"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
