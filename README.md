@@ -27,7 +27,7 @@ Keep your agents writing idiomatic Effect, without hand-configuring the Effect l
 
 ## Unstable APIs
 
-The `unstable-api-usage` rule is off. Effect 4 marks whole modules like `http`, `sql`, `cli` and `FileSystem` unstable, and those are the services that replace the banned globals. With the rule on, an agent asked to fetch a URL or read a file has no way to pass `vp check`.
+`unstable-api-usage` is off, so agents can use `http`, `sql`, `cli` and `FileSystem`.
 
 Experimental APIs still fail lint. These are mostly Effect UI, the MCP client, GraphQL, Protobuf and circuit breakers. To use them, turn off `effecttsgo/experimental-api-usage` in `vite.config.ts`.
 
