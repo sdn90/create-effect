@@ -4,14 +4,19 @@ An Effect project template built for AI agents.
 
 ## Create a project
 
-```bash
-vp create github:sdn90/create-effect-app/template -- my-app
-cd my-app
-git init
-vp config
-```
+1. Create the project:
 
-`vp config` turns on the pre-commit hook. `vp create` writes the hook files but turns them on only when it creates the git repository itself.
+   ```bash
+   vp create github:sdn90/create-effect-app/template -- my-app
+   ```
+
+2. Turn on the pre-commit hook:
+
+   ```bash
+   cd my-app
+   git init
+   vp config
+   ```
 
 ## What agents get
 
