@@ -1,6 +1,6 @@
 # create-effect-app
 
-AI agents write Effect 3, or skip Effect's APIs for plain TypeScript. This template keeps them on idiomatic Effect 4.
+Keep your agents writing idiomatic Effect, without hand-configuring the Effect lint rules, tsrs patching and agent instructions.
 
 ## Create a project
 
